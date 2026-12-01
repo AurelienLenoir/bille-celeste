@@ -1,170 +1,99 @@
 {
   "id": "w1-03",
   "version": 3,
-  "name": {
-    "fr": "Pentes douces",
-    "en": "Gentle Slopes"
-  },
+  "name": { "fr": "Pentes douces", "en": "Gentle Slopes" },
   "world": 1,
-  "parTimeSec": 35,
-  "spawn": {
-    "cell": [0, 0, 0]
-  },
+  "parTimeSec": 30,
+  "spawn": { "cell": [0, 0, 0] },
   "pieces": [
+    { "type": "platform", "cell": [0, 0, 0], "size": [3, 3], "rot": 0, "surface": "mint" },
     {
-      "type": "platform",
-      "cell": [0, 0, 0],
-      "size": [3, 3],
-      "rot": 0,
-      "surface": "mint"
-    },
-    {
-      "type": "bridge",
+      "type": "ramp",
       "cell": [0, 0, -2],
       "rot": 0,
       "length": 4,
-      "width": "narrow",
-      "surface": "wood"
-    },
-    {
-      "type": "ramp",
-      "cell": [0, 0, -6],
-      "rot": 0,
-      "length": 4,
-      "drop": 4,
-      "width": "normal",
-      "rails": "none",
-      "surface": "cream"
-    },
-    {
-      "type": "ramp",
-      "cell": [0, -4, -10],
-      "rot": 0,
-      "length": 2,
-      "drop": 3,
+      "drop": 2,
       "width": "normal",
       "rails": "both",
       "surface": "cream"
-    },
-    {
-      "type": "ramp",
-      "cell": [0, -7, -12],
-      "rot": 0,
-      "length": 2,
-      "drop": 2,
-      "width": "normal",
-      "rails": "none",
-      "surface": "cream"
-    },
-    {
-      "type": "ramp",
-      "cell": [0, -9, -14],
-      "rot": 0,
-      "length": 2,
-      "drop": 3,
-      "width": "normal",
-      "rails": "none",
-      "surface": "cream"
-    },
-    {
-      "type": "platform",
-      "cell": [0, -12, -17],
-      "size": [3, 3],
-      "rot": 0,
-      "surface": "lav"
     },
     {
       "type": "straight",
-      "cell": [2, -12, -17],
-      "rot": 90,
-      "length": 2,
-      "width": "normal",
-      "rails": "none",
-      "surface": "cream"
-    },
-    {
-      "type": "bridge",
-      "cell": [0, -12, -19],
+      "cell": [0, -2, -6],
       "rot": 0,
-      "length": 4,
-      "width": "narrow",
-      "surface": "wood"
-    },
-    {
-      "type": "ramp",
-      "cell": [0, -12, -23],
-      "rot": 0,
-      "length": 2,
-      "drop": 3,
-      "width": "normal",
-      "rails": "both",
-      "surface": "cream"
-    },
-    {
-      "type": "ramp",
-      "cell": [0, -15, -25],
-      "rot": 0,
-      "length": 4,
-      "drop": 5,
+      "length": 3,
       "width": "normal",
       "rails": "both",
       "surface": "cream"
     },
     {
       "type": "curve",
-      "cell": [0, -20, -29],
+      "cell": [0, -2, -9],
       "rot": 0,
-      "radius": 1,
+      "radius": 3,
       "angle": 90,
       "dir": "left",
       "width": "wide",
+      "rails": "both",
+      "surface": "cream"
+    },
+    { "type": "platform", "cell": [-4, -2, -11], "size": [3, 3], "rot": 0, "surface": "lav" },
+    {
+      "type": "straight",
+      "cell": [-4, -2, -9],
+      "rot": 180,
+      "length": 2,
+      "width": "normal",
       "rails": "none",
       "surface": "cream"
     },
     {
-      "type": "stairs",
-      "cell": [-1, -20, -29],
+      "type": "ramp",
+      "cell": [-6, -2, -11],
       "rot": 270,
-      "steps": 3,
-      "width": "normal",
-      "surface": "cream"
-    },
-    {
-      "type": "straight",
-      "cell": [-4, -23, -29],
-      "rot": 270,
-      "length": 2,
+      "length": 3,
+      "drop": 6,
       "width": "wide",
-      "rails": "none",
-      "surface": "cream"
-    },
-    {
-      "type": "straight",
-      "cell": [-6, -23, -29],
-      "rot": 270,
-      "length": 2,
-      "width": "normal",
       "rails": "both",
       "surface": "cream"
     },
     {
-      "type": "halfPipe",
-      "cell": [-8, -23, -29],
+      "type": "ramp",
+      "cell": [-9, -8, -11],
       "rot": 270,
-      "length": 5,
-      "surface": "lav"
+      "length": 3,
+      "drop": 6,
+      "width": "normal",
+      "rails": "both",
+      "surface": "cream"
     },
+    { "type": "platform", "cell": [-13, -14, -11], "size": [5, 3], "rot": 270, "surface": "mint" },
+    { "type": "bridge", "cell": [-15, -14, -13], "rot": 270, "length": 4, "width": "narrow", "surface": "wood" },
     {
-      "type": "platform",
-      "cell": [-14, -23, -29],
-      "size": [3, 3],
-      "rot": 0,
-      "surface": "lav"
+      "type": "straight",
+      "cell": [-15, -14, -9],
+      "rot": 270,
+      "length": 4,
+      "width": "normal",
+      "rails": "both",
+      "surface": "cream"
+    },
+    { "type": "platform", "cell": [-20, -14, -11], "size": [5, 3], "rot": 270, "surface": "mint" },
+    {
+      "type": "curve",
+      "cell": [-22, -14, -11],
+      "rot": 270,
+      "radius": 2,
+      "angle": 90,
+      "dir": "right",
+      "width": "wide",
+      "rails": "both",
+      "surface": "cream"
     },
     {
       "type": "ramp",
-      "cell": [-16, -23, -29],
-      "rot": 270,
+      "cell": [-23, -14, -13],
+      "rot": 0,
       "length": 2,
       "drop": 2,
       "width": "normal",
@@ -172,67 +101,68 @@
       "surface": "cream"
     },
     {
-      "type": "platform",
-      "cell": [-19, -25, -29],
-      "size": [3, 3],
+      "type": "ramp",
+      "cell": [-23, -16, -15],
       "rot": 0,
-      "surface": "lav"
+      "length": 2,
+      "drop": -2,
+      "width": "normal",
+      "rails": "none",
+      "surface": "cream"
     },
     {
-      "type": "wall",
-      "cell": [-20, -25, -28],
-      "rot": 270,
-      "length": 3,
-      "height": 0.6
-    }
+      "type": "straight",
+      "cell": [-23, -14, -17],
+      "rot": 0,
+      "length": 2,
+      "width": "normal",
+      "rails": "both",
+      "surface": "cream"
+    },
+    {
+      "type": "curve",
+      "cell": [-23, -14, -19],
+      "rot": 0,
+      "radius": 1,
+      "angle": 90,
+      "dir": "right",
+      "width": "wide",
+      "rails": "none",
+      "surface": "cream"
+    },
+    {
+      "type": "ramp",
+      "cell": [-22, -14, -19],
+      "rot": 90,
+      "length": 2,
+      "drop": 2,
+      "width": "normal",
+      "rails": "both",
+      "surface": "cream"
+    },
+    {
+      "type": "ramp",
+      "cell": [-20, -16, -19],
+      "rot": 90,
+      "length": 2,
+      "drop": 3,
+      "width": "normal",
+      "rails": "both",
+      "surface": "cream"
+    },
+    { "type": "platform", "cell": [-17, -19, -19], "size": [3, 3], "rot": 0, "surface": "lav" },
+    { "type": "wall", "cell": [-16, -19, -20], "rot": 90, "length": 3, "height": 0.6 }
   ],
   "entities": [
-    {
-      "type": "checkpoint",
-      "cell": [0, -12, -17]
-    },
-    {
-      "type": "hiddenGem",
-      "cell": [3, -12, -17]
-    },
-    {
-      "type": "checkpoint",
-      "cell": [-14, -23, -29]
-    },
-    {
-      "type": "crystal",
-      "cell": [0, 0, -4]
-    },
-    {
-      "type": "crystal",
-      "cell": [0, -12, -21]
-    },
-    {
-      "type": "crystal",
-      "cell": [-5, -23, -29]
-    },
-    {
-      "type": "crystal",
-      "cell": [-7, -23, -29]
-    },
-    {
-      "type": "crystal",
-      "cell": [-9, -23, -29]
-    },
-    {
-      "type": "goal",
-      "cell": [-19, -25, -29]
-    }
+    { "type": "checkpoint", "cell": [-4, -2, -11] },
+    { "type": "hiddenGem", "cell": [-4, -2, -8] },
+    { "type": "checkpoint", "cell": [-20, -14, -11] },
+    { "type": "crystal", "cell": [0, -2, -7] },
+    { "type": "crystal", "cell": [-20, -14, -11] },
+    { "type": "crystal", "cell": [-23, -14, -18] },
+    { "type": "goal", "cell": [-17, -19, -19] }
   ],
-  "modifiers": [
-    {
-      "type": "shield",
-      "cell": [-4, -23, -29]
-    }
-  ],
+  "modifiers": [{ "type": "hourglass", "cell": [-16, -14, -13] }],
   "signs": [],
-  "decor": {
-    "theme": "garden",
-    "seed": 304
-  }
+  "decor": { "theme": "garden", "seed": 103000 }
 }

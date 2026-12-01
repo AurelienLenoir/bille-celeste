@@ -31,6 +31,8 @@ npm run level:bot                                        # le bot termine chaque
 npm run level:bot -- --level poc --record                # enregistre un replay de non-régression
 npm run level:gen -- --world 2 --difficulty 0.5 --seed 42  # génère un niveau (validé et testé par le bot)
 npm run level:gen -- --world 3 --difficulty 0.5 --seed 7 --focus ice,tiles  # met en avant des mécaniques
+npm run level:gen -- --world 2 --difficulty 0.6 --seed 3 --style serpentine --twist 0.8 --forks 2  # style et réglages (--help pour la liste)
+npm run level:campaign  # régénère les niveaux 3 à 20 de la campagne à partir de leurs recettes
 npm run level:bot -- --par                               # recalibre le temps de référence des niveaux de la campagne
 ```
 

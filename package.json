@@ -17,6 +17,7 @@
     "level:validate": "tsx tools/level-validate.ts",
     "level:bot": "tsx tools/level-bot.ts",
     "level:gen": "tsx tools/level-gen.ts",
+    "level:campaign": "tsx tools/campaign-gen.ts",
     "art:icons": "tsx tools/make-icons.ts && capacitor-assets generate --ios --android --iconBackgroundColor '#6fbcff' --splashBackgroundColor '#6fbcff' --splashBackgroundColorDark '#6fbcff'",
     "native:sync": "npm run build && cap sync",
     "beta:funnel": "tsx tools/beta-funnel.ts",

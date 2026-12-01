@@ -55,8 +55,14 @@ test('the editor generates a level and calibrates its par time with the bot', as
   await panel.getByLabel('Monde').selectOption('2');
   await panel.getByRole('spinbutton', { name: 'Graine' }).fill('42');
   await panel.getByRole('spinbutton', { name: 'Graine' }).press('Tab');
+  await panel.getByLabel('Style').selectOption({ label: 'Lacets' });
+  await panel.getByRole('button', { name: 'Réglages fins' }).click();
+  const fine = page.getByRole('group', { name: 'Réglages fins' });
+  await expect(fine.getByRole('slider')).toHaveCount(13);
+  await fine.getByRole('slider', { name: /Embranchements/ }).fill('2');
+  await expect(fine.getByRole('button', { name: 'Revenir aux valeurs de la difficulté' })).toBeEnabled();
   await panel.getByRole('button', { name: 'Générer', exact: true }).click();
-  await expect(page.getByRole('status')).toContainText('gen-w2-42', { timeout: 30_000 });
+  await expect(page.getByRole('status')).toContainText('gen-w2-42 (Lacets)', { timeout: 30_000 });
   await expect(page.getByRole('status')).toContainText('temps de référence');
   await expect(page.getByLabel('Identifiant')).toHaveValue('gen-w2-42');
   await expect(page.getByText('✓ Niveau valide')).toBeVisible();
