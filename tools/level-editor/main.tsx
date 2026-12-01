@@ -3,9 +3,8 @@ import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { useSyncExternalStore } from 'preact/compat';
 import { createStore } from 'zustand/vanilla';
 import { initPhysics } from '../../src/engine/physics';
-import { parTimeFrom, runBot } from '../../src/game/bot';
+import { runBot } from '../../src/game/bot';
 import { DEFAULT_LEVEL, EDITOR_LEVEL_KEY, fetchLevel, LEVEL_IDS } from '../../src/levels/catalog';
-import { generateLevel } from '../../src/levels/generate';
 import { parseLevel } from '../../src/levels/loader';
 import {
   BONUS_TYPES,
@@ -38,6 +37,7 @@ import {
   type EditorState,
   type Tool,
 } from './model';
+import { GeneratePanel } from './generatePanel';
 import { createPreview, type Preview } from './preview';
 import './editor.css';
 
@@ -68,87 +68,6 @@ store.subscribe(({ level }, previous) => {
 });
 
 const openLevel = (level: Level) => store.setState(initialState(level, store.getState().opened + 1), true);
-
-// ——— Generator ———
-
-const randomSeed = () => 1 + Math.floor(Math.random() * 999_999);
-
-/** Runs the procedural generator (same as `npm run level:gen`) and opens its level, par time set by the bot. */
-const GeneratePanel = ({ notify, close }: { notify: (message: string) => void; close: () => void }) => {
-  const [options, setOptions] = useState({ world: 1, difficulty: 0.3, seed: randomSeed() });
-  const [busy, setBusy] = useState(false);
-
-  const generate = () => {
-    setBusy(true);
-    // Lets the button show its busy state before the generator and the bot take the main thread.
-    setTimeout(() => {
-      try {
-        const level = generateLevel(options);
-        const run = runBot(level);
-        if (run.won) level.parTimeSec = parTimeFrom(run.time);
-        openLevel(level);
-        notify(
-          run.won
-            ? `${level.id} : ${level.pieces.length} pièces, bot en ${run.time.toFixed(1)} s, temps de référence ${level.parTimeSec} s`
-            : `${level.id} généré, mais le bot ne le termine pas : essaie une autre graine`,
-        );
-        close();
-      } catch (error) {
-        notify(error instanceof Error ? error.message : String(error));
-      } finally {
-        setBusy(false);
-      }
-    }, 30);
-  };
-
-  return (
-    <div class="gen" role="group" aria-label="Générer un niveau">
-      <label>
-        Monde
-        <select
-          value={options.world}
-          onChange={(e) => setOptions({ ...options, world: Number(e.currentTarget.value) })}
-        >
-          {[1, 2, 3, 4].map((w) => (
-            <option value={w}>{w}</option>
-          ))}
-        </select>
-      </label>
-      <label>
-        Difficulté <b>{Math.round(options.difficulty * 100)} %</b>
-        <input
-          type="range"
-          min={0}
-          max={1}
-          step={0.05}
-          value={options.difficulty}
-          onInput={(e) => setOptions({ ...options, difficulty: Number(e.currentTarget.value) })}
-        />
-      </label>
-      <label>
-        Graine
-        <input
-          type="number"
-          min={1}
-          value={options.seed}
-          onChange={(e) =>
-            setOptions({ ...options, seed: Math.max(1, Math.round(Number(e.currentTarget.value)) || 1) })
-          }
-        />
-      </label>
-      <button
-        aria-label="Graine au hasard"
-        title="Graine au hasard"
-        onClick={() => setOptions({ ...options, seed: randomSeed() })}
-      >
-        🎲
-      </button>
-      <button class="primary" disabled={busy} onClick={generate}>
-        {busy ? 'Génération…' : 'Générer'}
-      </button>
-    </div>
-  );
-};
 
 // ——— Toolbar ———
 
@@ -265,7 +184,7 @@ const Toolbar = ({ notify }: { notify: (message: string) => void }) => {
       <button class="primary" onClick={exportLevel}>
         Exporter
       </button>
-      {generating && <GeneratePanel notify={notify} close={() => setGenerating(false)} />}
+      {generating && <GeneratePanel notify={notify} close={() => setGenerating(false)} open={openLevel} />}
     </header>
   );
 };

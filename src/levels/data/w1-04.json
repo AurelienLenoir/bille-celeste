@@ -1,113 +1,121 @@
 {
   "id": "w1-04",
   "version": 3,
-  "name": {
-    "fr": "Le jardin suspendu",
-    "en": "The Hanging Garden"
-  },
+  "name": { "fr": "Le jardin suspendu", "en": "The Hanging Garden" },
   "world": 1,
   "parTimeSec": 30,
-  "spawn": {
-    "cell": [0, 0, 0]
-  },
+  "spawn": { "cell": [0, 0, 0] },
   "pieces": [
-    {
-      "type": "platform",
-      "cell": [0, 0, 0],
-      "size": [3, 3],
-      "rot": 0,
-      "surface": "mint"
-    },
+    { "type": "platform", "cell": [0, 0, 0], "size": [3, 3], "rot": 0, "surface": "mint" },
     {
       "type": "straight",
       "cell": [0, 0, -2],
       "rot": 0,
-      "length": 3,
-      "width": "normal",
-      "rails": "none",
-      "surface": "cream"
-    },
-    {
-      "type": "ramp",
-      "cell": [0, 0, -5],
-      "rot": 0,
       "length": 4,
-      "drop": 2,
-      "width": "normal",
-      "rails": "none",
-      "surface": "cream"
-    },
-    {
-      "type": "ramp",
-      "cell": [0, -2, -9],
-      "rot": 0,
-      "length": 2,
-      "drop": 2,
       "width": "normal",
       "rails": "both",
       "surface": "cream"
     },
     {
-      "type": "platform",
-      "cell": [0, -4, -12],
-      "size": [3, 3],
+      "type": "curve",
+      "cell": [0, 0, -6],
       "rot": 0,
-      "surface": "mint"
-    },
-    {
-      "type": "funnel",
-      "cell": [0, -4, -14],
-      "rot": 0,
-      "diameter": 3,
+      "radius": 1,
+      "angle": 90,
+      "dir": "right",
+      "width": "wide",
+      "rails": "none",
       "surface": "cream"
     },
     {
-      "type": "platform",
-      "cell": [0, -4, -17],
-      "size": [3, 3],
-      "rot": 0,
-      "surface": "mint"
-    },
-    {
-      "type": "funnel",
-      "cell": [0, -4, -19],
-      "rot": 0,
-      "diameter": 3,
+      "type": "ramp",
+      "cell": [1, 0, -6],
+      "rot": 90,
+      "length": 4,
+      "drop": 4,
+      "width": "normal",
+      "rails": "both",
       "surface": "cream"
-    },
-    {
-      "type": "platform",
-      "cell": [0, -4, -22],
-      "size": [3, 3],
-      "rot": 0,
-      "surface": "lav"
     },
     {
       "type": "straight",
-      "cell": [-2, -4, -22],
-      "rot": 270,
+      "cell": [5, -4, -6],
+      "rot": 90,
+      "length": 2,
+      "width": "normal",
+      "rails": "both",
+      "surface": "cream"
+    },
+    { "type": "stairs", "cell": [7, -4, -6], "rot": 90, "steps": 2, "width": "normal", "surface": "cream" },
+    {
+      "type": "curve",
+      "cell": [9, -6, -6],
+      "rot": 90,
+      "radius": 2,
+      "angle": 90,
+      "dir": "left",
+      "width": "wide",
+      "rails": "none",
+      "surface": "cream"
+    },
+    { "type": "platform", "cell": [10, -6, -9], "size": [3, 3], "rot": 0, "surface": "lav" },
+    {
+      "type": "straight",
+      "cell": [12, -6, -9],
+      "rot": 90,
       "length": 2,
       "width": "normal",
       "rails": "none",
       "surface": "cream"
     },
+    { "type": "bridge", "cell": [10, -6, -11], "rot": 0, "length": 3, "width": "narrow", "surface": "wood" },
+    { "type": "platform", "cell": [10, -6, -15], "size": [3, 3], "rot": 0, "surface": "rose" },
     {
-      "type": "platform",
-      "cell": [0, -4, -25],
-      "size": [3, 3],
+      "type": "curve",
+      "cell": [10, -6, -17],
       "rot": 0,
-      "surface": "mint"
+      "radius": 1,
+      "angle": 90,
+      "dir": "left",
+      "width": "wide",
+      "rails": "none",
+      "surface": "cream"
     },
     {
-      "type": "funnel",
-      "cell": [0, -4, -27],
-      "rot": 0,
-      "diameter": 3,
+      "type": "straight",
+      "cell": [9, -6, -17],
+      "rot": 270,
+      "length": 1,
+      "width": "normal",
+      "rails": "none",
       "surface": "cream"
     },
     {
       "type": "curve",
-      "cell": [0, -4, -29],
+      "cell": [8, -6, -17],
+      "rot": 270,
+      "radius": 1,
+      "angle": 90,
+      "dir": "right",
+      "width": "wide",
+      "rails": "none",
+      "surface": "cream"
+    },
+    { "type": "platform", "cell": [8, -6, -19], "size": [5, 3], "rot": 0, "surface": "mint" },
+    { "type": "bridge", "cell": [10, -6, -21], "rot": 0, "length": 4, "width": "narrow", "surface": "wood" },
+    {
+      "type": "straight",
+      "cell": [6, -6, -21],
+      "rot": 0,
+      "length": 4,
+      "width": "normal",
+      "rails": "both",
+      "surface": "cream"
+    },
+    { "type": "platform", "cell": [8, -6, -26], "size": [5, 3], "rot": 0, "surface": "mint" },
+    {
+      "type": "curve",
+      "cell": [8, -6, -28],
       "rot": 0,
       "radius": 2,
       "angle": 90,
@@ -117,113 +125,36 @@
       "surface": "cream"
     },
     {
-      "type": "halfPipe",
-      "cell": [-2, -4, -30],
+      "type": "straight",
+      "cell": [6, -6, -29],
       "rot": 270,
-      "length": 5,
-      "surface": "lav"
-    },
-    {
-      "type": "platform",
-      "cell": [-8, -4, -30],
-      "size": [3, 3],
-      "rot": 0,
-      "surface": "mint"
-    },
-    {
-      "type": "funnel",
-      "cell": [-10, -4, -30],
-      "rot": 270,
-      "diameter": 3,
+      "length": 4,
+      "width": "normal",
+      "rails": "both",
       "surface": "cream"
     },
-    {
-      "type": "platform",
-      "cell": [-13, -4, -30],
-      "size": [3, 3],
-      "rot": 0,
-      "surface": "lav"
-    },
-    {
-      "type": "platform",
-      "cell": [-16, -4, -30],
-      "size": [3, 3],
-      "rot": 0,
-      "surface": "mint"
-    },
-    {
-      "type": "funnel",
-      "cell": [-18, -4, -30],
-      "rot": 270,
-      "diameter": 3,
-      "surface": "cream"
-    },
-    {
-      "type": "platform",
-      "cell": [-21, -4, -30],
-      "size": [3, 3],
-      "rot": 0,
-      "surface": "lav"
-    },
-    {
-      "type": "wall",
-      "cell": [-22, -4, -29],
-      "rot": 270,
-      "length": 3,
-      "height": 0.6
-    }
+    { "type": "gap", "cell": [2, -6, -29], "rot": 270, "length": 1, "surface": "rose" },
+    { "type": "platform", "cell": [-1, -6, -29], "size": [3, 3], "rot": 0, "surface": "rose" },
+    { "type": "platform", "cell": [-4, -6, -29], "size": [3, 3], "rot": 0, "surface": "lav" },
+    { "type": "wall", "cell": [-5, -6, -28], "rot": 270, "length": 3, "height": 0.6 }
   ],
   "entities": [
-    {
-      "type": "checkpoint",
-      "cell": [0, -4, -22]
-    },
-    {
-      "type": "hiddenGem",
-      "cell": [-3, -4, -22]
-    },
-    {
-      "type": "checkpoint",
-      "cell": [-13, -4, -30]
-    },
-    {
-      "type": "crystal",
-      "cell": [0, 0, -3]
-    },
-    {
-      "type": "crystal",
-      "cell": [0, -4, -12]
-    },
-    {
-      "type": "crystal",
-      "cell": [0, -4, -17]
-    },
-    {
-      "type": "crystal",
-      "cell": [0, -4, -25]
-    },
-    {
-      "type": "crystal",
-      "cell": [-3, -4, -30]
-    },
-    {
-      "type": "crystal",
-      "cell": [-8, -4, -30]
-    },
-    {
-      "type": "goal",
-      "cell": [-21, -4, -30]
-    }
+    { "type": "checkpoint", "cell": [10, -6, -9] },
+    { "type": "hiddenGem", "cell": [13, -6, -9] },
+    { "type": "checkpoint", "cell": [8, -6, -26] },
+    { "type": "checkpoint", "cell": [-1, -6, -29] },
+    { "type": "crystal", "cell": [0, 0, -4] },
+    { "type": "crystal", "cell": [6, -4, -6] },
+    { "type": "crystal", "cell": [10, -6, -15] },
+    { "type": "crystal", "cell": [9, -6, -17] },
+    { "type": "crystal", "cell": [8, -6, -26] },
+    { "type": "crystal", "cell": [4, -6, -29] },
+    { "type": "goal", "cell": [-4, -6, -29] }
   ],
   "modifiers": [
-    {
-      "type": "hourglass",
-      "cell": [0, 0, -2]
-    }
+    { "type": "shield", "cell": [0, 0, -2] },
+    { "type": "hourglass", "cell": [10, -6, -22] }
   ],
   "signs": [],
-  "decor": {
-    "theme": "garden",
-    "seed": 2122
-  }
+  "decor": { "theme": "garden", "seed": 143595 }
 }

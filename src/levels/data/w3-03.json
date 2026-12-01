@@ -1,204 +1,25 @@
 {
   "id": "w3-03",
   "version": 3,
-  "name": {
-    "fr": "Dalles fragiles",
-    "en": "Brittle Tiles"
-  },
+  "name": { "fr": "Dalles fragiles", "en": "Brittle Tiles" },
   "world": 3,
   "parTimeSec": 60,
-  "spawn": {
-    "cell": [0, 0, 0]
-  },
+  "spawn": { "cell": [0, 0, 0] },
   "pieces": [
+    { "type": "platform", "cell": [0, 0, 0], "size": [3, 3], "rot": 0, "surface": "mint" },
     {
-      "type": "platform",
-      "cell": [0, 0, 0],
-      "size": [3, 3],
-      "rot": 0,
-      "surface": "mint"
-    },
-    {
-      "type": "fallingTile",
+      "type": "straight",
       "cell": [0, 0, -2],
-      "delay": 0.6200000000000001,
-      "surface": "rose"
+      "rot": 0,
+      "length": 2,
+      "width": "normal",
+      "rails": "none",
+      "surface": "cream"
     },
     {
-      "type": "fallingTile",
-      "cell": [0, 0, -3],
-      "delay": 0.6200000000000001,
-      "surface": "rose"
-    },
-    {
-      "type": "bridge",
+      "type": "curve",
       "cell": [0, 0, -4],
       "rot": 0,
-      "length": 4,
-      "width": "narrow",
-      "surface": "wood"
-    },
-    {
-      "type": "stairs",
-      "cell": [0, 0, -8],
-      "rot": 0,
-      "steps": 2,
-      "width": "normal",
-      "surface": "cream"
-    },
-    {
-      "type": "straight",
-      "cell": [0, -2, -10],
-      "rot": 0,
-      "length": 5,
-      "width": "narrow",
-      "rails": "none",
-      "surface": "cream"
-    },
-    {
-      "type": "halfPipe",
-      "cell": [0, -2, -15],
-      "rot": 0,
-      "length": 3,
-      "surface": "lav"
-    },
-    {
-      "type": "ramp",
-      "cell": [0, -2, -18],
-      "rot": 0,
-      "length": 4,
-      "drop": 4,
-      "width": "normal",
-      "rails": "none",
-      "surface": "cream"
-    },
-    {
-      "type": "platform",
-      "cell": [0, -6, -23],
-      "size": [3, 3],
-      "rot": 0,
-      "surface": "lav"
-    },
-    {
-      "type": "straight",
-      "cell": [-2, -6, -23],
-      "rot": 270,
-      "length": 2,
-      "width": "normal",
-      "rails": "none",
-      "surface": "cream"
-    },
-    {
-      "type": "ramp",
-      "cell": [0, -6, -25],
-      "rot": 0,
-      "length": 4,
-      "drop": 4,
-      "width": "normal",
-      "rails": "both",
-      "surface": "cream"
-    },
-    {
-      "type": "curve",
-      "cell": [0, -10, -29],
-      "rot": 0,
-      "radius": 1,
-      "angle": 90,
-      "dir": "right",
-      "width": "normal",
-      "rails": "none",
-      "surface": "cream"
-    },
-    {
-      "type": "bridge",
-      "cell": [1, -10, -29],
-      "rot": 90,
-      "length": 2,
-      "width": "narrow",
-      "surface": "wood"
-    },
-    {
-      "type": "platform",
-      "cell": [4, -10, -29],
-      "size": [3, 3],
-      "rot": 0,
-      "surface": "rose"
-    },
-    {
-      "type": "movingPlatform",
-      "path": [
-        [6.5, -10, -29],
-        [10.5, -10, -29]
-      ],
-      "size": [2, 1.5],
-      "speed": 2.7199999999999998,
-      "pause": 0.85,
-      "surface": "lav"
-    },
-    {
-      "type": "platform",
-      "cell": [13, -10, -29],
-      "size": [3, 3],
-      "rot": 0,
-      "surface": "mint"
-    },
-    {
-      "type": "ramp",
-      "cell": [15, -10, -29],
-      "rot": 90,
-      "length": 2,
-      "drop": 2,
-      "width": "normal",
-      "rails": "both",
-      "surface": "cream"
-    },
-    {
-      "type": "straight",
-      "cell": [17, -12, -29],
-      "rot": 90,
-      "length": 4,
-      "width": "normal",
-      "rails": "none",
-      "surface": "cream"
-    },
-    {
-      "type": "bridge",
-      "cell": [21, -12, -29],
-      "rot": 90,
-      "length": 2,
-      "width": "narrow",
-      "surface": "wood"
-    },
-    {
-      "type": "stairs",
-      "cell": [23, -12, -29],
-      "rot": 90,
-      "steps": 2,
-      "width": "normal",
-      "surface": "cream"
-    },
-    {
-      "type": "fallingTile",
-      "cell": [25, -14, -29],
-      "delay": 0.6200000000000001,
-      "surface": "rose"
-    },
-    {
-      "type": "fallingTile",
-      "cell": [26, -14, -29],
-      "delay": 0.6200000000000001,
-      "surface": "rose"
-    },
-    {
-      "type": "fallingTile",
-      "cell": [27, -14, -29],
-      "delay": 0.6200000000000001,
-      "surface": "rose"
-    },
-    {
-      "type": "curve",
-      "cell": [28, -14, -29],
-      "rot": 90,
       "radius": 1,
       "angle": 90,
       "dir": "left",
@@ -207,20 +28,52 @@
       "surface": "cream"
     },
     {
-      "type": "ramp",
-      "cell": [28, -14, -30],
-      "rot": 0,
-      "length": 3,
-      "drop": 2,
+      "type": "straight",
+      "cell": [-1, 0, -4],
+      "rot": 270,
+      "length": 1,
       "width": "normal",
       "rails": "none",
       "surface": "cream"
     },
     {
       "type": "curve",
-      "cell": [28, -16, -33],
+      "cell": [-2, 0, -4],
+      "rot": 270,
+      "radius": 1,
+      "angle": 90,
+      "dir": "right",
+      "width": "normal",
+      "rails": "none",
+      "surface": "cream"
+    },
+    { "type": "platform", "cell": [-2, 0, -6], "size": [3, 3], "rot": 0, "surface": "mint" },
+    { "type": "funnel", "cell": [-2, 0, -8], "rot": 0, "diameter": 3, "surface": "cream" },
+    {
+      "type": "curve",
+      "cell": [-2, 0, -10],
       "rot": 0,
-      "radius": 2,
+      "radius": 1,
+      "angle": 90,
+      "dir": "left",
+      "width": "normal",
+      "rails": "none",
+      "surface": "cream"
+    },
+    {
+      "type": "straight",
+      "cell": [-3, 0, -10],
+      "rot": 270,
+      "length": 1,
+      "width": "normal",
+      "rails": "none",
+      "surface": "cream"
+    },
+    {
+      "type": "curve",
+      "cell": [-4, 0, -10],
+      "rot": 270,
+      "radius": 1,
       "angle": 90,
       "dir": "right",
       "width": "normal",
@@ -229,95 +82,169 @@
     },
     {
       "type": "straight",
-      "cell": [30, -16, -34],
-      "rot": 90,
-      "length": 3,
+      "cell": [-4, 0, -11],
+      "rot": 0,
+      "length": 2,
       "width": "wide",
       "rails": "both",
       "surface": "cream"
     },
     {
-      "type": "platform",
-      "cell": [34, -16, -34],
-      "size": [3, 3],
+      "type": "curve",
+      "cell": [-4, 0, -13],
       "rot": 0,
-      "surface": "lav"
+      "radius": 1,
+      "angle": 90,
+      "dir": "left",
+      "width": "normal",
+      "rails": "none",
+      "surface": "cream"
+    },
+    { "type": "fallingTile", "cell": [-5, 0, -13], "delay": 0.6200000000000001, "surface": "rose" },
+    { "type": "fallingTile", "cell": [-6, 0, -13], "delay": 0.6200000000000001, "surface": "rose" },
+    { "type": "platform", "cell": [-8, 0, -13], "size": [3, 3], "rot": 0, "surface": "lav" },
+    {
+      "type": "straight",
+      "cell": [-8, 0, -11],
+      "rot": 180,
+      "length": 2,
+      "width": "normal",
+      "rails": "none",
+      "surface": "cream"
     },
     {
-      "type": "wall",
-      "cell": [35, -16, -35],
+      "type": "ramp",
+      "cell": [-10, 0, -13],
+      "rot": 270,
+      "length": 4,
+      "drop": -2,
+      "width": "narrow",
+      "rails": "none",
+      "surface": "cream"
+    },
+    {
+      "type": "curve",
+      "cell": [-14, 2, -13],
+      "rot": 270,
+      "radius": 2,
+      "angle": 180,
+      "dir": "right",
+      "width": "normal",
+      "rails": "none",
+      "surface": "cream"
+    },
+    { "type": "fallingTile", "cell": [-13, 2, -16], "delay": 0.6200000000000001, "surface": "rose" },
+    { "type": "fallingTile", "cell": [-12, 2, -16], "delay": 0.6200000000000001, "surface": "rose" },
+    {
+      "type": "straight",
+      "cell": [-11, 2, -16],
       "rot": 90,
       "length": 3,
-      "height": 0.6
-    }
+      "width": "narrow",
+      "rails": "none",
+      "surface": "cream"
+    },
+    {
+      "type": "curve",
+      "cell": [-8, 2, -16],
+      "rot": 90,
+      "radius": 1,
+      "angle": 90,
+      "dir": "left",
+      "width": "normal",
+      "rails": "none",
+      "surface": "cream"
+    },
+    { "type": "stairs", "cell": [-8, 2, -17], "rot": 0, "steps": 2, "width": "normal", "surface": "cream" },
+    {
+      "type": "curve",
+      "cell": [-8, 0, -19],
+      "rot": 0,
+      "radius": 1,
+      "angle": 90,
+      "dir": "right",
+      "width": "normal",
+      "rails": "none",
+      "surface": "cream"
+    },
+    {
+      "type": "ramp",
+      "cell": [-7, 0, -19],
+      "rot": 90,
+      "length": 3,
+      "drop": -2,
+      "width": "narrow",
+      "rails": "none",
+      "surface": "cream"
+    },
+    {
+      "type": "straight",
+      "cell": [-4, 2, -19],
+      "rot": 90,
+      "length": 2,
+      "width": "narrow",
+      "rails": "none",
+      "surface": "cream"
+    },
+    {
+      "type": "curve",
+      "cell": [-2, 2, -19],
+      "rot": 90,
+      "radius": 2,
+      "angle": 180,
+      "dir": "left",
+      "width": "normal",
+      "rails": "none",
+      "surface": "cream"
+    },
+    { "type": "platform", "cell": [-4, 2, -22], "size": [3, 3], "rot": 0, "surface": "lav" },
+    {
+      "type": "ramp",
+      "cell": [-6, 2, -22],
+      "rot": 270,
+      "length": 4,
+      "drop": 3,
+      "width": "narrow",
+      "rails": "both",
+      "surface": "cream"
+    },
+    { "type": "fallingTile", "cell": [-10, -1, -22], "delay": 0.6200000000000001, "surface": "rose" },
+    { "type": "fallingTile", "cell": [-11, -1, -22], "delay": 0.6200000000000001, "surface": "rose" },
+    { "type": "platform", "cell": [-13, -1, -22], "size": [5, 3], "rot": 270, "surface": "mint" },
+    { "type": "bridge", "cell": [-15, -1, -24], "rot": 270, "length": 4, "width": "narrow", "surface": "wood" },
+    {
+      "type": "straight",
+      "cell": [-15, -1, -20],
+      "rot": 270,
+      "length": 4,
+      "width": "normal",
+      "rails": "both",
+      "surface": "cream"
+    },
+    { "type": "platform", "cell": [-20, -1, -22], "size": [5, 3], "rot": 270, "surface": "mint" },
+    { "type": "platform", "cell": [-23, -1, -22], "size": [3, 3], "rot": 0, "surface": "lav" },
+    { "type": "wall", "cell": [-24, -1, -21], "rot": 270, "length": 3, "height": 0.6 }
   ],
   "entities": [
-    {
-      "type": "checkpoint",
-      "cell": [0, -6, -23]
-    },
-    {
-      "type": "hiddenGem",
-      "cell": [-3, -6, -23]
-    },
-    {
-      "type": "checkpoint",
-      "cell": [13, -10, -29]
-    },
-    {
-      "type": "crystal",
-      "cell": [0, 0, -6]
-    },
-    {
-      "type": "crystal",
-      "cell": [0, -2, -12]
-    },
-    {
-      "type": "crystal",
-      "cell": [0, -2, -16]
-    },
-    {
-      "type": "crystal",
-      "cell": [2, -10, -29]
-    },
-    {
-      "type": "crystal",
-      "cell": [4, -10, -29]
-    },
-    {
-      "type": "crystal",
-      "cell": [19, -12, -29]
-    },
-    {
-      "type": "crystal",
-      "cell": [22, -12, -29]
-    },
-    {
-      "type": "goal",
-      "cell": [34, -16, -34]
-    }
+    { "type": "checkpoint", "cell": [-8, 0, -13] },
+    { "type": "hiddenGem", "cell": [-8, 0, -10] },
+    { "type": "checkpoint", "cell": [-4, 2, -22] },
+    { "type": "checkpoint", "cell": [-20, -1, -22] },
+    { "type": "crystal", "cell": [0, 0, -3] },
+    { "type": "crystal", "cell": [-1, 0, -4] },
+    { "type": "crystal", "cell": [-2, 0, -6] },
+    { "type": "crystal", "cell": [-3, 0, -10] },
+    { "type": "crystal", "cell": [-4, 0, -12] },
+    { "type": "crystal", "cell": [-10, 2, -16] },
+    { "type": "crystal", "cell": [-3, 2, -19] },
+    { "type": "goal", "cell": [-23, -1, -22] }
   ],
   "modifiers": [
-    {
-      "type": "feather",
-      "cell": [0, -2, -10]
-    },
-    {
-      "type": "slowMo",
-      "cell": [17, -12, -29]
-    },
-    {
-      "type": "wind",
-      "cell": [31, -16, -34],
-      "size": [3, 1],
-      "rot": 0,
-      "strength": 4.1,
-      "gusts": 3
-    }
+    { "type": "sand", "cell": [0, 0, -3], "size": [1, 2] },
+    { "type": "wind", "cell": [-4, 0, -12], "size": [1, 2], "rot": 270, "strength": 4.1, "gusts": 3 },
+    { "type": "sand", "cell": [-4, 2, -19], "size": [2, 1] },
+    { "type": "hourglass", "cell": [-16, -1, -24] }
   ],
   "signs": [],
-  "decor": {
-    "theme": "glacier",
-    "seed": 18366
-  }
+  "decor": { "theme": "glacier", "seed": 334676 }
 }

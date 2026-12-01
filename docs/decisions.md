@@ -2,6 +2,21 @@
 
 Journal des choix structurants (le plus récent en haut).
 
+## 2026-12-01 — Générateur de parcours diversifié
+
+- **Constat** : les niveaux générés se ressemblaient (souvent une longue ligne droite). Le générateur choisissait chaque pièce au hasard sans plan, n'enchaînait jamais deux virages, et ne pouvait tourner que vers le centre une fois parti de côté.
+- **Parcours en « jambes »** : le parcours avance par tronçons d'une longueur tirée selon le réglage `twist`, puis tourne (virage, demi-tour à 180° depuis une direction latérale, ou chicane en S). Il ne fait jamais face à la caméra (cap 180 interdit, comme avant) et reste dans une largeur bornée autour du départ.
+- **Sept styles** (`generator/params.ts`) : varié, lacets (grands balayages reliés par des demi-tours), zigzag, toboggan (descente), ascension (rampes à gravir, creux), archipel (îlots, sauts, bacs, embranchements), funambule (pistes étroites, ponts, peu de rebords). Sans style demandé, la graine en choisit un.
+- **Treize réglages** dérivés de la difficulté puis du style, chacun modifiable à la main : longueur, virages, virages serrés, dénivelé, étroitesse, rebords, sauts et îlots, pièces mobiles, embranchements, cristaux, bonus, malus, checkpoints. Exposés dans l'éditeur (« Réglages fins ») et en ligne de commande (`--twist 0.8 --forks 2 …`).
+- **Nouvelles formes** : montée (rampe gravie, 12° au plus pour que la bille et le bot passent), creux (descente puis remontée), îlots reliés par des ponts, demi-tour, chicane, et **embranchement** : une large plateforme se sépare en un pont étroit avec un bonus (le raccourci) et une voie à rebords, ralentie par du sable à partir du monde 2 (le chemin sûr), qui se rejoignent sur une autre plateforme avec checkpoint. Aucun cristal n'est sur une seule des deux voies.
+- **Pas de raccourci involontaire** : un nouveau tronçon ne peut pas toucher (case voisine) une partie du parcours autre que celle d'où il sort, sinon la bille pourrait passer ou tomber de l'une à l'autre et sauter un passage (les plateformes sont ouvertes sur tous les côtés).
+- **Après un saut, un pad de vitesse, une pente, des dalles ou un demi-tube**, quelques cases droites avant le prochain virage : la bille en sort vite.
+- **Option `accept`** de `generateLevel` : l'éditeur et `level:gen` font jouer le bot sur chaque brouillon et passent au suivant de la série tant qu'il échoue (8 essais, puis le premier brouillon valide). Sans elle, le bot termine environ 95 % des tirages (les échecs sont presque tous à difficulté 0,9 et plus).
+- **Campagne régénérée** (niveaux 3 à 20) par `npm run level:campaign`, à partir de recettes versionnées dans `tools/campaign-gen.ts` (difficulté, style, mécaniques mises en avant) : deux niveaux consécutifs n'ont jamais le même style. Retenu : premier brouillon valide, terminé par le bot sans chute, avec les mécaniques mises en avant et une gemme. Les noms sont conservés, les temps de référence recalibrés.
+- **Mécaniques mises en avant** (`focus`) : un tronçon sur trois environ est tiré parmi elles, et les malus mis en avant sont posés plus souvent. **Au plus 8 pièces mobiles** par parcours, pour tenir le budget de draw calls.
+- **Un repos ou un embranchement** ne suit jamais directement un autre, et passe après le virage dû.
+- **La gemme cachée** peut maintenant aussi se trouver à côté d'une plateforme d'atterrissage ou d'un embranchement, plus seulement d'une plateforme de repos.
+
 ## 2026-11-28 — Phases 7 et 8 : préparation de la bêta et de la sortie
 
 - **Ce qui peut se faire sans comptes ni appareils est fait ; les phases restent décochées** tant que leurs critères (testeurs réels, app acceptée sur les stores) ne sont pas remplis.

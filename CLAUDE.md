@@ -9,7 +9,7 @@ TypeScript strict · Vite · Three.js · Rapier (`@dimforge/rapier3d-compat`) ·
 ## Commandes
 - `npm run dev` : jeu sur localhost (éditeur sur `/editor`)
 - `npm run typecheck` · `npm run lint` · `npm test` · `npm run test:e2e`
-- `npm run level:validate` · `npm run level:bot` · `npm run level:gen -- --world N --difficulty 0..1 --seed S`
+- `npm run level:validate` · `npm run level:bot` · `npm run level:gen -- --world N --difficulty 0..1 --seed S [--style S] [--twist …]` · `npm run level:campaign`
 - `npm run build` puis `npx cap sync` pour les apps natives
 
 ## Règles d'architecture

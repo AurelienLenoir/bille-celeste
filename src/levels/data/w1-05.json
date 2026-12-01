@@ -1,58 +1,19 @@
 {
   "id": "w1-05",
   "version": 3,
-  "name": {
-    "fr": "Le grand tour",
-    "en": "The Grand Tour"
-  },
+  "name": { "fr": "Le grand tour", "en": "The Grand Tour" },
   "world": 1,
-  "parTimeSec": 40,
-  "spawn": {
-    "cell": [0, 0, 0]
-  },
+  "parTimeSec": 35,
+  "spawn": { "cell": [0, 0, 0] },
   "pieces": [
-    {
-      "type": "platform",
-      "cell": [0, 0, 0],
-      "size": [3, 3],
-      "rot": 0,
-      "surface": "mint"
-    },
-    {
-      "type": "halfPipe",
-      "cell": [0, 0, -2],
-      "rot": 0,
-      "length": 3,
-      "surface": "lav"
-    },
-    {
-      "type": "bridge",
-      "cell": [0, 0, -5],
-      "rot": 0,
-      "length": 2,
-      "width": "narrow",
-      "surface": "wood"
-    },
-    {
-      "type": "bridge",
-      "cell": [0, 0, -7],
-      "rot": 0,
-      "length": 2,
-      "width": "narrow",
-      "surface": "wood"
-    },
-    {
-      "type": "halfPipe",
-      "cell": [0, 0, -9],
-      "rot": 0,
-      "length": 5,
-      "surface": "lav"
-    },
+    { "type": "platform", "cell": [0, 0, 0], "size": [3, 3], "rot": 0, "surface": "mint" },
+    { "type": "platform", "cell": [0, 0, -3], "size": [3, 3], "rot": 0, "surface": "mint" },
+    { "type": "funnel", "cell": [0, 0, -5], "rot": 0, "diameter": 3, "surface": "cream" },
     {
       "type": "curve",
-      "cell": [0, 0, -14],
+      "cell": [0, 0, -7],
       "rot": 0,
-      "radius": 1,
+      "radius": 2,
       "angle": 90,
       "dir": "left",
       "width": "normal",
@@ -61,23 +22,27 @@
     },
     {
       "type": "straight",
-      "cell": [-1, 0, -14],
+      "cell": [-2, 0, -8],
       "rot": 270,
-      "length": 3,
+      "length": 2,
       "width": "normal",
-      "rails": "none",
+      "rails": "both",
       "surface": "cream"
     },
     {
-      "type": "platform",
-      "cell": [-5, 0, -14],
-      "size": [3, 3],
-      "rot": 0,
-      "surface": "lav"
+      "type": "straight",
+      "cell": [-4, 0, -8],
+      "rot": 270,
+      "length": 2,
+      "width": "normal",
+      "rails": "both",
+      "surface": "cream"
     },
+    { "type": "halfPipe", "cell": [-6, 0, -8], "rot": 270, "length": 3, "surface": "lav" },
+    { "type": "platform", "cell": [-10, 0, -8], "size": [3, 3], "rot": 0, "surface": "lav" },
     {
       "type": "straight",
-      "cell": [-5, 0, -12],
+      "cell": [-10, 0, -6],
       "rot": 180,
       "length": 2,
       "width": "normal",
@@ -85,173 +50,95 @@
       "surface": "cream"
     },
     {
-      "type": "straight",
-      "cell": [-7, 0, -14],
-      "rot": 270,
-      "length": 5,
-      "width": "normal",
-      "rails": "none",
-      "surface": "cream"
-    },
-    {
-      "type": "ramp",
-      "cell": [-12, 0, -14],
-      "rot": 270,
-      "length": 3,
-      "drop": 3,
-      "width": "normal",
-      "rails": "none",
-      "surface": "cream"
-    },
-    {
-      "type": "stairs",
-      "cell": [-15, -3, -14],
-      "rot": 270,
-      "steps": 3,
-      "width": "normal",
-      "surface": "cream"
-    },
-    {
       "type": "curve",
-      "cell": [-18, -6, -14],
+      "cell": [-12, 0, -8],
       "rot": 270,
-      "radius": 3,
-      "angle": 90,
+      "radius": 2,
+      "angle": 180,
       "dir": "right",
       "width": "normal",
       "rails": "none",
       "surface": "cream"
     },
     {
-      "type": "platform",
-      "cell": [-20, -6, -18],
-      "size": [3, 3],
-      "rot": 0,
-      "surface": "lav"
-    },
-    {
       "type": "ramp",
-      "cell": [-20, -6, -20],
-      "rot": 0,
-      "length": 3,
-      "drop": 4,
-      "width": "normal",
-      "rails": "both",
-      "surface": "cream"
-    },
-    {
-      "type": "bridge",
-      "cell": [-20, -10, -23],
-      "rot": 0,
-      "length": 2,
-      "width": "narrow",
-      "surface": "wood"
-    },
-    {
-      "type": "bridge",
-      "cell": [-20, -10, -25],
-      "rot": 0,
-      "length": 2,
-      "width": "narrow",
-      "surface": "wood"
-    },
-    {
-      "type": "ramp",
-      "cell": [-20, -10, -27],
-      "rot": 0,
+      "cell": [-11, 0, -11],
+      "rot": 90,
       "length": 2,
       "drop": 3,
       "width": "normal",
       "rails": "both",
       "surface": "cream"
     },
-    {
-      "type": "bridge",
-      "cell": [-20, -13, -29],
-      "rot": 0,
-      "length": 3,
-      "width": "narrow",
-      "surface": "wood"
-    },
+    { "type": "stairs", "cell": [-9, -3, -11], "rot": 90, "steps": 2, "width": "normal", "surface": "cream" },
     {
       "type": "straight",
-      "cell": [-20, -13, -32],
-      "rot": 0,
-      "length": 5,
-      "width": "narrow",
+      "cell": [-7, -5, -11],
+      "rot": 90,
+      "length": 2,
+      "width": "normal",
       "rails": "none",
       "surface": "cream"
     },
     {
-      "type": "platform",
-      "cell": [-20, -13, -38],
-      "size": [3, 3],
-      "rot": 0,
-      "surface": "lav"
+      "type": "straight",
+      "cell": [-5, -5, -11],
+      "rot": 90,
+      "length": 2,
+      "width": "normal",
+      "rails": "none",
+      "surface": "cream"
     },
     {
-      "type": "wall",
-      "cell": [-21, -13, -39],
-      "rot": 0,
-      "length": 3,
-      "height": 0.6
-    }
+      "type": "curve",
+      "cell": [-3, -5, -11],
+      "rot": 90,
+      "radius": 2,
+      "angle": 180,
+      "dir": "left",
+      "width": "normal",
+      "rails": "none",
+      "surface": "cream"
+    },
+    { "type": "stairs", "cell": [-4, -5, -14], "rot": 270, "steps": 2, "width": "normal", "surface": "cream" },
+    { "type": "bridge", "cell": [-6, -7, -14], "rot": 270, "length": 2, "width": "narrow", "surface": "wood" },
+    { "type": "platform", "cell": [-9, -7, -14], "size": [3, 3], "rot": 0, "surface": "lav" },
+    {
+      "type": "curve",
+      "cell": [-11, -7, -14],
+      "rot": 270,
+      "radius": 2,
+      "angle": 180,
+      "dir": "right",
+      "width": "normal",
+      "rails": "none",
+      "surface": "cream"
+    },
+    {
+      "type": "straight",
+      "cell": [-10, -7, -17],
+      "rot": 90,
+      "length": 5,
+      "width": "normal",
+      "rails": "none",
+      "surface": "cream"
+    },
+    { "type": "platform", "cell": [-4, -7, -17], "size": [3, 3], "rot": 0, "surface": "lav" },
+    { "type": "wall", "cell": [-3, -7, -18], "rot": 90, "length": 3, "height": 0.6 }
   ],
   "entities": [
-    {
-      "type": "checkpoint",
-      "cell": [-5, 0, -14]
-    },
-    {
-      "type": "hiddenGem",
-      "cell": [-5, 0, -11]
-    },
-    {
-      "type": "checkpoint",
-      "cell": [-20, -6, -18]
-    },
-    {
-      "type": "crystal",
-      "cell": [0, 0, -3]
-    },
-    {
-      "type": "crystal",
-      "cell": [0, 0, -6]
-    },
-    {
-      "type": "crystal",
-      "cell": [0, 0, -8]
-    },
-    {
-      "type": "crystal",
-      "cell": [0, 0, -10]
-    },
-    {
-      "type": "crystal",
-      "cell": [-2, 0, -14]
-    },
-    {
-      "type": "crystal",
-      "cell": [-9, 0, -14]
-    },
-    {
-      "type": "goal",
-      "cell": [-20, -13, -38]
-    }
+    { "type": "checkpoint", "cell": [-10, 0, -8] },
+    { "type": "hiddenGem", "cell": [-10, 0, -5] },
+    { "type": "checkpoint", "cell": [-9, -7, -14] },
+    { "type": "crystal", "cell": [0, 0, -3] },
+    { "type": "crystal", "cell": [-3, 0, -8] },
+    { "type": "crystal", "cell": [-5, 0, -8] },
+    { "type": "crystal", "cell": [-7, 0, -8] },
+    { "type": "crystal", "cell": [-6, -5, -11] },
+    { "type": "crystal", "cell": [-4, -5, -11] },
+    { "type": "goal", "cell": [-4, -7, -17] }
   ],
-  "modifiers": [
-    {
-      "type": "shield",
-      "cell": [-1, 0, -14]
-    },
-    {
-      "type": "shield",
-      "cell": [-7, 0, -14]
-    }
-  ],
+  "modifiers": [{ "type": "hourglass", "cell": [-4, 0, -8] }],
   "signs": [],
-  "decor": {
-    "theme": "garden",
-    "seed": 2324
-  }
+  "decor": { "theme": "garden", "seed": 120838 }
 }

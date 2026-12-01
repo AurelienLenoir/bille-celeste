@@ -151,6 +151,27 @@ h3 {
   width: 90px;
 }
 
+.toolbar .gen-params {
+  flex-basis: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 6px 14px;
+  align-items: end;
+}
+
+.toolbar .gen-params label {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 2px;
+  font-size: 0.9em;
+}
+
+/* A knob moved by hand, which no longer follows the difficulty. */
+.toolbar .gen-params label.manual b {
+  color: var(--accent);
+}
+
 .toolbar button.on {
   background: #e3ecff;
   border-color: var(--accent);
